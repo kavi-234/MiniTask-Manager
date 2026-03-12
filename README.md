@@ -308,18 +308,6 @@ Stop-Process -Id <PID> -Force
 - Check JWT_SECRET is set in environment variables
 - Ensure token is included in Authorization header as `Bearer <token>`
 
-## Future Enhancements
-
-- [ ] Task sharing between users
-- [ ] Task comments and attachments
-- [ ] Email notifications for due tasks
-- [ ] Task categories/tags
-- [ ] Advanced search functionality
-- [ ] Task analytics dashboard
-- [ ] Mobile app (React Native)
-- [ ] Real-time updates with WebSocket
-
-
 ## Author
 
 Kaveesha Prabuddhi
